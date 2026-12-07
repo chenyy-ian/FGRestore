@@ -1,0 +1,2 @@
+# CPU prediction-level reconstruction; no model download or torch required.
+numpy==2.3.5

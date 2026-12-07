@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Companion code for the empirical study. Paper authors and DOI will be added when confirmed."
+title: "Correct Sources, Different Decisions: Re-examining Generative Restoration Assessment"
+type: software
+authors:
+  - name: "FGRestore contributors"
+version: 0.1.0
+date-released: 2026-12-07
+url: "https://github.com/chenyy-ian/FGRestore"
+repository-code: "https://github.com/chenyy-ian/FGRestore"
+license: MIT

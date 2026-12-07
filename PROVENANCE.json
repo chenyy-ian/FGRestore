@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-07",
+  "scope": "Server-sourced T02 companion release; T03 excluded",
+  "model_function_source": "reference/code/p3/run_p3_unified_audit.py",
+  "reference_scripts": [
+    {
+      "source": "server T02 code/extract_q0_q3_features.py",
+      "source_sha256": "e084cc53ec9ab9fbb46cdcc81fb474deb2571ed6d46f19202432a4a9611dcae5",
+      "released_path": "reference/code/extract_q0_q3_features.py",
+      "changes": "Environment-based paths; checkpoint path resolution; official Hugging Face endpoint; mapping terminology. Historical numerical implementations retained, use canonical replay for final v7."
+    },
+    {
+      "source": "server T02 code/extract_q4_controls.py",
+      "source_sha256": "fad4360e57a538d76f66f2ca1007768c46ddb4d1afa9fa11237a1cb45ea63be1",
+      "released_path": "reference/code/extract_q4_controls.py",
+      "changes": "Environment-based paths; checkpoint path resolution; official Hugging Face endpoint; mapping terminology. Historical numerical implementations retained, use canonical replay for final v7."
+    },
+    {
+      "source": "server T02 code/train_eval_q0_q3.py",
+      "source_sha256": "4ffb0ae71c3c51450cf9d60d0ce209b85de59455d3f4074b35332df9f3c3be3a",
+      "released_path": "reference/code/train_eval_q0_q3.py",
+      "changes": "Environment-based paths; checkpoint path resolution; official Hugging Face endpoint; mapping terminology. Historical numerical implementations retained, use canonical replay for final v7."
+    },
+    {
+      "source": "server T02 code/run_gate_q4_analysis.py",
+      "source_sha256": "36219f45a99554f90118febee76fd307374391f73fd1bddcb5b4c162ddcf909b",
+      "released_path": "reference/code/run_gate_q4_analysis.py",
+      "changes": "Environment-based paths; checkpoint path resolution; official Hugging Face endpoint; mapping terminology. Historical numerical implementations retained, use canonical replay for final v7."
+    },
+    {
+      "source": "server T02 code/q5/download_q5_dev_images.py",
+      "source_sha256": "3696883057701f69e815c6176d4a44c1b716a4549d1dfb727a931ed8d3b48282",
+      "released_path": "reference/code/q5/download_q5_dev_images.py",
+      "changes": "Environment-based paths; checkpoint path resolution; official Hugging Face endpoint; mapping terminology. Historical numerical implementations retained, use canonical replay for final v7."
+    },
+    {
+      "source": "server T02 code/q5/extract_q5_features.py",
+      "source_sha256": "73d45288214cf5948dea0fd725976c9ce291f7df1cea880dc00826eaa1657753",
+      "released_path": "reference/code/q5/extract_q5_features.py",
+      "changes": "Environment-based paths; checkpoint path resolution; official Hugging Face endpoint; mapping terminology. Historical numerical implementations retained, use canonical replay for final v7."
+    },
+    {
+      "source": "server T02 code/q5/check_phash_overlap.py",
+      "source_sha256": "50c87f0f2baca61ae4280abcd4f3ef8539ca3fe1f6eef580f85798805838232e",
+      "released_path": "reference/code/q5/check_phash_overlap.py",
+      "changes": "Environment-based paths; checkpoint path resolution; official Hugging Face endpoint; mapping terminology. Historical numerical implementations retained, use canonical replay for final v7."
+    },
+    {
+      "source": "server T02 code/q5/run_gate_q5_matrix.py",
+      "source_sha256": "f469ed779ea2b6047cb4da6fc33b7aae5dec5524c5397aa7ad7bb6332756b441",
+      "released_path": "reference/code/q5/run_gate_q5_matrix.py",
+      "changes": "Environment-based paths; checkpoint path resolution; official Hugging Face endpoint; mapping terminology. Historical numerical implementations retained, use canonical replay for final v7."
+    },
+    {
+      "source": "server T02 code/q55/run_q55a_clip_diagnosis.py",
+      "source_sha256": "777ed5abb44e6e291f8402b426eac0690f4bf519e1dba8ce561e889c2c8c4e11",
+      "released_path": "reference/code/q55/run_q55a_clip_diagnosis.py",
+      "changes": "Environment-based paths; checkpoint path resolution; official Hugging Face endpoint; mapping terminology. Historical numerical implementations retained, use canonical replay for final v7."
+    },
+    {
+      "source": "server T02 code/p3/extract_p3_qualiclip.py",
+      "source_sha256": "7df347c28182f07130610c92bbefba5054410a50f97772419eade106199bc713",
+      "released_path": "reference/code/p3/extract_p3_qualiclip.py",
+      "changes": "Environment-based paths; checkpoint path resolution; official Hugging Face endpoint; mapping terminology. Historical numerical implementations retained, use canonical replay for final v7."
+    },
+    {
+      "source": "server T02 code/p3/run_p3_unified_audit.py",
+      "source_sha256": "3a8893ac54959c1c5e79e978954f1aade2c8ff11804676bca27b4fd0236c3974",
+      "released_path": "reference/code/p3/run_p3_unified_audit.py",
+      "changes": "Environment-based paths; checkpoint path resolution; official Hugging Face endpoint; mapping terminology. Historical numerical implementations retained, use canonical replay for final v7."
+    },
+    {
+      "source": "server T02 code/p3/run_p3_supplementary_audit.py",
+      "source_sha256": "4db8ccacc2863eb40e5d08ff4fa65161c1511033b94a1c6c9124d6012dca95be",
+      "released_path": "reference/code/p3/run_p3_supplementary_audit.py",
+      "changes": "Environment-based paths; checkpoint path resolution; official Hugging Face endpoint; mapping terminology. Historical numerical implementations retained, use canonical replay for final v7."
+    },
+    {
+      "source": "server T02 code/p3/run_p3_polish_probes.py",
+      "source_sha256": "610b7e80ec1ae0a4d9a9c95d7e4c2d49970dadf5b4cb18a392387d180f29f33e",
+      "released_path": "reference/code/p3/run_p3_polish_probes.py",
+      "changes": "Environment-based paths; checkpoint path resolution; official Hugging Face endpoint; mapping terminology. Historical numerical implementations retained, use canonical replay for final v7."
+    },
+    {
+      "source": "server T02 code/papergate/run_papergate_p2_analyses.py",
+      "source_sha256": "a021863be8fb169bfa5dd8d84ca673bbdf0224c6e0aa2335778098228c17e8cf",
+      "released_path": "reference/code/papergate/run_papergate_p2_analyses.py",
+      "changes": "Environment-based paths; checkpoint path resolution; official Hugging Face endpoint; mapping terminology. Historical numerical implementations retained, use canonical replay for final v7."
+    },
+    {
+      "source": "server T02 code/p4a/download_p4a_sealed_images.py",
+      "source_sha256": "de79287069eb44f8dbcb8fca7da80e83e1ea1bdef0fa5fbe54a58c8145c01bfa",
+      "released_path": "reference/code/p4a/download_p4a_sealed_images.py",
+      "changes": "Environment-based paths; checkpoint path resolution; official Hugging Face endpoint; mapping terminology. Historical numerical implementations retained, use canonical replay for final v7."
+    },
+    {
+      "source": "server T02 code/p4a/extract_p4a_features.py",
+      "source_sha256": "a3f2835f20a163d9e468d4ee75bfafcdb6de038a24c37b28d388caa03f03be65",
+      "released_path": "reference/code/p4a/extract_p4a_features.py",
+      "changes": "Environment-based paths; checkpoint path resolution; official Hugging Face endpoint; mapping terminology. Historical numerical implementations retained, use canonical replay for final v7."
+    },
+    {
+      "source": "server T02 code/p4a/run_p4a_phash_hygiene.py",
+      "source_sha256": "21325cea16bb4db50aa98cf4e7a043b9c1906aa57732758f117a2f51031fbf9b",
+      "released_path": "reference/code/p4a/run_p4a_phash_hygiene.py",
+      "changes": "Environment-based paths; checkpoint path resolution; official Hugging Face endpoint; mapping terminology. Historical numerical implementations retained, use canonical replay for final v7."
+    },
+    {
+      "source": "server T02 code/p4a/run_p4a_sealed_evaluation.py",
+      "source_sha256": "ec43e4f94e7536e68e27162c5fd65d54fad93a6f9f75d849cdbf17b78831f58b",
+      "released_path": "reference/code/p4a/run_p4a_sealed_evaluation.py",
+      "changes": "Environment-based paths; checkpoint path resolution; official Hugging Face endpoint; mapping terminology. Historical numerical implementations retained, use canonical replay for final v7."
+    },
+    {
+      "source": "server T02 code/p4a/run_p4a_ckdn_baseline.py",
+      "source_sha256": "ae398cfa9c9a5843527ff1492debd3be41f76cd20574790a041938c4efcbd9cb",
+      "released_path": "reference/code/p4a/run_p4a_ckdn_baseline.py",
+      "changes": "Environment-based paths; checkpoint path resolution; official Hugging Face endpoint; mapping terminology. Historical numerical implementations retained, use canonical replay for final v7."
+    },
+    {
+      "source": "server T02 code/p4b/download_p4b_disrqad.py",
+      "source_sha256": "7f52c169cde4b24b65dbd8bf5a91dfa87bb1b3ac9d0181417ebdd88a14c99e75",
+      "released_path": "reference/code/p4b/download_p4b_disrqad.py",
+      "changes": "Environment-based paths; checkpoint path resolution; official Hugging Face endpoint; mapping terminology. Historical numerical implementations retained, use canonical replay for final v7."
+    },
+    {
+      "source": "server T02 code/p4b/extract_p4b_features.py",
+      "source_sha256": "e47008a3743e5b317a363bc830be4633d2dce3bab7779ad226d9ff3560465ccc",
+      "released_path": "reference/code/p4b/extract_p4b_features.py",
+      "changes": "Environment-based paths; checkpoint path resolution; official Hugging Face endpoint; mapping terminology. Historical numerical implementations retained, use canonical replay for final v7."
+    },
+    {
+      "source": "server T02 code/p4b/run_p4b_disrqad_eval.py",
+      "source_sha256": "fbf8f4ca6a3f1492930f3f3b1dd66b4b8bf7e4384acde475e171ed564c4025b2",
+      "released_path": "reference/code/p4b/run_p4b_disrqad_eval.py",
+      "changes": "Environment-based paths; checkpoint path resolution; official Hugging Face endpoint; mapping terminology. Historical numerical implementations retained, use canonical replay for final v7."
+    },
+    {
+      "source": "server T02 code/paper_audit/replay_primary_ap.py",
+      "source_sha256": "723d9b2c8f617e424f52b13527ff82dd93c69cfafe53d9d7b0e0e2bfa411121e",
+      "released_path": "reference/code/paper_audit/replay_primary_ap.py",
+      "changes": "Environment-based paths; checkpoint path resolution; official Hugging Face endpoint; mapping terminology. Historical numerical implementations retained, use canonical replay for final v7."
+    },
+    {
+      "source": "server T02 code/revision_r2/statistics_helper.py",
+      "source_sha256": "a0c1f6d60232fd1a54093666ac35163cac5c01dc3aace82079747d85808adfaf",
+      "released_path": "reference/code/revision_r2/statistics_helper.py",
+      "changes": "Environment-based paths; checkpoint path resolution; official Hugging Face endpoint; mapping terminology. Historical numerical implementations retained, use canonical replay for final v7."
+    },
+    {
+      "source": "server T02 code/revision_r2/recover_pairwise.py",
+      "source_sha256": "7b028424790b959b0353703cf1f0a6e62682930f16bc72bbeab64356a6e939e2",
+      "released_path": "reference/code/revision_r2/recover_pairwise.py",
+      "changes": "Environment-based paths; checkpoint path resolution; official Hugging Face endpoint; mapping terminology. Historical numerical implementations retained, use canonical replay for final v7."
+    },
+    {
+      "source": "server T02 code/revision_r2/recover_ckdn_full.py",
+      "source_sha256": "17430fba73a8b9a86ede2c7720454c8d857dcd880f0fa2f3e2250140b12357f7",
+      "released_path": "reference/code/revision_r2/recover_ckdn_full.py",
+      "changes": "Environment-based paths; checkpoint path resolution; official Hugging Face endpoint; mapping terminology. Historical numerical implementations retained, use canonical replay for final v7."
+    },
+    {
+      "source": "server T02 code/revision_r2/reconcile_paper_ap.py",
+      "source_sha256": "2beb2dc2933a34e585d34d37da1c021edcd448cbed98df36fb79f4cfd75593bd",
+      "released_path": "reference/code/revision_r2/reconcile_paper_ap.py",
+      "changes": "Environment-based paths; checkpoint path resolution; official Hugging Face endpoint; mapping terminology. Historical numerical implementations retained, use canonical replay for final v7."
+    },
+    {
+      "source": "server T02 code/revision_r2/summarize_paper_ap.py",
+      "source_sha256": "2401a928273d9087d7b831533e05efc3193356e95d01699dc14eae8e3ea41b28",
+      "released_path": "reference/code/revision_r2/summarize_paper_ap.py",
+      "changes": "Environment-based paths; checkpoint path resolution; official Hugging Face endpoint; mapping terminology. Historical numerical implementations retained, use canonical replay for final v7."
+    },
+    {
+      "source": "server T02 code/revision_r2/recompute_archived_pairwise.py",
+      "source_sha256": "1faa5c9f27dff063ec4e4e84b8f36a57b388a20ed815b617a14f395f7164c0f0",
+      "released_path": "reference/code/revision_r2/recompute_archived_pairwise.py",
+      "changes": "Environment-based paths; checkpoint path resolution; official Hugging Face endpoint; mapping terminology. Historical numerical implementations retained, use canonical replay for final v7."
+    },
+    {
+      "source": "server T02 code/revision_r2/validate_archives.py",
+      "source_sha256": "abd78efab06c3c01054312961418b28004f87b8b6fa98f2d14150d8b07196279",
+      "released_path": "reference/code/revision_r2/validate_archives.py",
+      "changes": "Environment-based paths; checkpoint path resolution; official Hugging Face endpoint; mapping terminology. Historical numerical implementations retained, use canonical replay for final v7."
+    }
+  ],
+  "public_data_policy": "No original pixels, per-image labels, prediction arrays, caches or actual checkpoint tensors are published. Protocol identifiers and aggregate results only.",
+  "default_statistics": "src/fgrestore/statistics.py implements corrected threshold-grouped AP and fixed paired content-cluster resampling; historical reference scripts may retain pre-R1 statistics."
+}
