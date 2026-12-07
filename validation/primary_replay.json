@@ -1,0 +1,179 @@
+{
+  "scope": "existing-prediction statistical replay, no model or image access",
+  "aggregation": "seed-mean; mismatch draw metrics averaged after evaluation",
+  "bootstrap_replicates": 5000,
+  "bootstrap_seed": 20261130,
+  "sensitivity_exclude_dev_eval_neardups": false,
+  "primary": [
+    {
+      "id": "T1",
+      "delta_pp": 4.452580993167478,
+      "ci95": [
+        4.017577053837554,
+        4.890532616605911
+      ],
+      "p_raw": 0.0001999600079984003,
+      "alternative": "greater",
+      "n_rows": 91767,
+      "n_clusters": 1435,
+      "p_holm": 0.0011997600479904018,
+      "reject_alpha05": true
+    },
+    {
+      "id": "T2",
+      "delta_pp": 7.417743830787309,
+      "ci95": [
+        6.237476031804934,
+        8.613236485847592
+      ],
+      "p_raw": 0.0001999600079984003,
+      "alternative": "greater",
+      "n_rows": 20424,
+      "n_clusters": 286,
+      "p_holm": 0.0011997600479904018,
+      "reject_alpha05": true
+    },
+    {
+      "id": "T3",
+      "delta_pp": 0.09473169539176139,
+      "ci95": [
+        0.00548720167122932,
+        0.18395004180922198
+      ],
+      "p_raw": 0.039192161567686463,
+      "alternative": "two-sided",
+      "n_rows": 54540,
+      "n_clusters": 1435,
+      "p_holm": 0.039192161567686463,
+      "reject_alpha05": true
+    },
+    {
+      "id": "T4",
+      "delta_pp": 4.2563707510492925,
+      "ci95": [
+        2.6240076259490466,
+        6.062272399597858
+      ],
+      "p_raw": 0.0001999600079984003,
+      "alternative": "greater",
+      "n_rows": 6063,
+      "n_clusters": 1435,
+      "n_positive": 1186,
+      "p_holm": 0.0011997600479904018,
+      "reject_alpha05": true
+    },
+    {
+      "id": "T5",
+      "delta_pp": -8.6023764833384,
+      "ci95": [
+        -12.135768642156227,
+        -4.820640821679864
+      ],
+      "p_raw": 0.0001999600079984003,
+      "alternative": "less",
+      "n_rows": 3792,
+      "n_clusters": 286,
+      "n_positive": 594,
+      "p_holm": 0.0011997600479904018,
+      "reject_alpha05": true
+    },
+    {
+      "id": "T6",
+      "delta_pp": -9.457126225863494,
+      "ci95": [
+        -13.512177928275216,
+        -5.409025026388679
+      ],
+      "p_raw": 0.0001999600079984003,
+      "alternative": "less",
+      "n_rows": 3792,
+      "n_clusters": 286,
+      "n_positive": 594,
+      "p_holm": 0.0011997600479904018,
+      "reject_alpha05": true
+    }
+  ],
+  "oracle": {
+    "scope": "P1 true-label, fixed policy diagnostics; not universal ceilings",
+    "hard_ensemble": {
+      "fix": 3972,
+      "break": 5636,
+      "net": -1664,
+      "delta_ensemble_acc_pp": -1.813288001133305
+    },
+    "soft_lambda": 1.5,
+    "soft_seed_mean_gain_pp": 0.822735841860367,
+    "soft_ensemble": {
+      "fix": 2546,
+      "break": 1808,
+      "net": 738,
+      "delta_ensemble_acc_pp": 0.8042106639641702
+    }
+  },
+  "comparison": {
+    "all_pass": true,
+    "tolerance": 1e-08,
+    "checks": [
+      {
+        "id": "T1",
+        "max_abs_errors": {
+          "delta_pp": 0.0,
+          "ci95": 0.0,
+          "p_raw": 0.0,
+          "p_holm": 0.0
+        },
+        "pass": true
+      },
+      {
+        "id": "T2",
+        "max_abs_errors": {
+          "delta_pp": 0.0,
+          "ci95": 0.0,
+          "p_raw": 0.0,
+          "p_holm": 0.0
+        },
+        "pass": true
+      },
+      {
+        "id": "T3",
+        "max_abs_errors": {
+          "delta_pp": 0.0,
+          "ci95": 0.0,
+          "p_raw": 0.0,
+          "p_holm": 0.0
+        },
+        "pass": true
+      },
+      {
+        "id": "T4",
+        "max_abs_errors": {
+          "delta_pp": 0.0,
+          "ci95": 0.0,
+          "p_raw": 0.0,
+          "p_holm": 0.0
+        },
+        "pass": true
+      },
+      {
+        "id": "T5",
+        "max_abs_errors": {
+          "delta_pp": 0.0,
+          "ci95": 0.0,
+          "p_raw": 0.0,
+          "p_holm": 0.0
+        },
+        "pass": true
+      },
+      {
+        "id": "T6",
+        "max_abs_errors": {
+          "delta_pp": 0.0,
+          "ci95": 0.0,
+          "p_raw": 0.0,
+          "p_holm": 0.0
+        },
+        "pass": true
+      }
+    ]
+  }
+}
