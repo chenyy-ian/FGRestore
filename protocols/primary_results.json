@@ -1,0 +1,158 @@
+{
+  "primary": [
+    {
+      "id": "T1",
+      "endpoint": "P1 CLIP_ML_NR - HiRQA_NR ACC",
+      "delta_pp": 4.452580993167478,
+      "ci95": [
+        4.017577053837554,
+        4.890532616605911
+      ],
+      "p_raw": 0.0001999600079984003,
+      "audit_level": "R2 frozen-head pairwise recovery + recomputation",
+      "p_holm": 0.0011997600479904018,
+      "reject_alpha05": true
+    },
+    {
+      "id": "T2",
+      "endpoint": "P3 CLIP_ML_NR - HiRQA_NR ACC",
+      "delta_pp": 7.417743830787309,
+      "ci95": [
+        6.237476031804934,
+        8.613236485847592
+      ],
+      "p_raw": 0.0001999600079984003,
+      "audit_level": "R2 frozen-head pairwise recovery + recomputation",
+      "p_holm": 0.0011997600479904018,
+      "reject_alpha05": true
+    },
+    {
+      "id": "T3",
+      "endpoint": "P2_any CLIP_ML LQ_true - mis_eval_3d ACC",
+      "delta_pp": 0.09473169539176139,
+      "ci95": [
+        0.00548720167122932,
+        0.18395004180922198
+      ],
+      "p_raw": 0.039192161567686463,
+      "audit_level": "R2 frozen-head pairwise recovery + recomputation",
+      "p_holm": 0.039192161567686463,
+      "reject_alpha05": true
+    },
+    {
+      "id": "T4",
+      "endpoint": "P2 CLIP_ML LQ_true - mis_eval_3d Hallucination Pooled AUPRC",
+      "delta_pp": 4.2563707510492925,
+      "ci95": [
+        2.6240076259490466,
+        6.062272399597858
+      ],
+      "p_raw": 0.0001999600079984003,
+      "audit_level": "R1 corrected AP (not redundantly rerun)",
+      "p_holm": 0.0011997600479904018,
+      "reject_alpha05": true
+    },
+    {
+      "id": "T5",
+      "endpoint": "P3 CLIP_ML Pooled AUPRC(LQ_true) - Pooled AUPRC(NR)",
+      "delta_pp": -8.6023764833384,
+      "ci95": [
+        -12.135768642156227,
+        -4.820640821679864
+      ],
+      "p_raw": 0.0001999600079984003,
+      "audit_level": "R1 corrected AP (not redundantly rerun)",
+      "p_holm": 0.0011997600479904018,
+      "reject_alpha05": true
+    },
+    {
+      "id": "T6",
+      "endpoint": "P3 QualiCLIP Pooled AUPRC(LQ_true) - Pooled AUPRC(NR)",
+      "delta_pp": -9.457126225863494,
+      "ci95": [
+        -13.512177928275216,
+        -5.409025026388679
+      ],
+      "p_raw": 0.0001999600079984003,
+      "audit_level": "R1 corrected AP (not redundantly rerun)",
+      "p_holm": 0.0011997600479904018,
+      "reject_alpha05": true
+    }
+  ],
+  "sensitivity_exclude_dev_eval_neardups": [
+    {
+      "id": "T1",
+      "endpoint": "P1 CLIP_ML_NR - HiRQA_NR ACC",
+      "delta_pp": 4.439785545036634,
+      "ci95": [
+        3.986420977665183,
+        4.877850874365861
+      ],
+      "p_raw": 0.0001999600079984003,
+      "p_holm": 0.0011997600479904018,
+      "reject_alpha05": true
+    },
+    {
+      "id": "T2",
+      "endpoint": "P3 CLIP_ML_NR - HiRQA_NR ACC",
+      "delta_pp": 7.433240008513844,
+      "ci95": [
+        6.214996062624841,
+        8.684522576137292
+      ],
+      "p_raw": 0.0001999600079984003,
+      "p_holm": 0.0011997600479904018,
+      "reject_alpha05": true
+    },
+    {
+      "id": "T3",
+      "endpoint": "P2_any CLIP_ML LQ_true - mis_eval_3d ACC",
+      "delta_pp": 0.09572737496759762,
+      "ci95": [
+        0.0062056924325096675,
+        0.18265043512154086
+      ],
+      "p_raw": 0.03519296140771846,
+      "p_holm": 0.03519296140771846,
+      "reject_alpha05": true
+    },
+    {
+      "id": "T4",
+      "endpoint": "P2 CLIP_ML LQ_true - mis_eval_3d Hallucination Pooled AUPRC",
+      "delta_pp": 4.259344886960143,
+      "ci95": [
+        2.597422328481916,
+        6.026903763778058
+      ],
+      "p_raw": 0.0001999600079984003,
+      "p_holm": 0.0011997600479904018,
+      "reject_alpha05": true
+    },
+    {
+      "id": "T5",
+      "endpoint": "P3 CLIP_ML Pooled AUPRC(LQ_true) - Pooled AUPRC(NR)",
+      "delta_pp": -8.58468140911068,
+      "ci95": [
+        -12.14403122674437,
+        -4.862567000957018
+      ],
+      "p_raw": 0.0001999600079984003,
+      "p_holm": 0.0011997600479904018,
+      "reject_alpha05": true
+    },
+    {
+      "id": "T6",
+      "endpoint": "P3 QualiCLIP Pooled AUPRC(LQ_true) - Pooled AUPRC(NR)",
+      "delta_pp": -9.458210487815766,
+      "ci95": [
+        -13.490632588068687,
+        -5.441133288889862
+      ],
+      "p_raw": 0.0001999600079984003,
+      "p_holm": 0.0011997600479904018,
+      "reject_alpha05": true
+    }
+  ],
+  "all_six_reject_after_audit": true,
+  "all_six_sensitivity_reject": true
+}
